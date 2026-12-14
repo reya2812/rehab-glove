@@ -1,0 +1,39 @@
+# capture start 2026-12-01T09:11:42.315277 port=/dev/cu.usbserial-0001
+# typed 2026-12-01T09:11:46.706929 t
+# TARE upper R0=159797
+# TARE lower R0=586549
+# typed 2026-12-01T09:11:54.351605 s
+# SWEEP high side from 1500 us
+SWEEP,1500
+SWEEP,1505
+SWEEP,1510
+SWEEP,1515
+SWEEP,1520
+SWEEP,1525
+����������������������������������������������������������������SWEEP,1535
+SWEEP,1540
+# STOP (sweep: motion seen) at 1540 us - NO PULSES
+# lower cell change -1.083 N, rate -2.59 N/s -> UNWINDS (tension fell)
+# EDGE high side: 1540
+# SWEEP low side from 1500 us
+SWEEP,1500
+SWEEP,1495
+SWEEP,1490
+SWEEP,1485
+SWEEP,1480
+SWEEP,1475
+SWEEP,1470
+SWEEP,1465
+SWEEP,1460
+SWEEP,1455
+SWEEP,1450
+SWEEP,1445
+SWEEP,1440
+SWEEP,1435
+SWEEP,1430
+# STOP (sweep: motion seen) at 1430 us - NO PULSES
+# lower cell change +2.125 N, rate +5.07 N/s -> WINDS (tension rose)
+# EDGE low side: 1430
+# SWEEP RESULT LOWER: high edge 1540 us, low edge 1430 us
+# STOP_US = 1485 us, dead band 1435..1535 us. Now check direction and speed with p1540 and p1430
+# capture end 2026-12-01T09:16:22.914057

@@ -1,0 +1,254 @@
+# capture start 2026-12-01T11:35:29.415549 port=/dev/cu.usbserial-0001
+# typed 2026-12-01T11:35:37.605698 l
+  OPEN (straight) = 1553 counts (sd 3.0, n=50)
+Hold the finger HALF (about 45 deg at the knuckle) and keep it still, then send any letter
+# typed 2026-12-01T11:35:52.714056 l
+  HALF (about 45 deg at the knuckle) = 1261 counts (sd 2.9, n=50)
+Hold the finger CLOSED (fully bent) and keep it still, then send any letter
+# typed 2026-12-01T11:36:01.517619 l
+  CLOSED (fully bent) = 901 counts (sd 7.0, n=50)
+CAL,open=1553,half=1261,closed=901
+PASTE: const float FLEX_OPEN_RAW = 1553, FLEX_HALF_RAW = 1261, FLEX_CLOSED_RAW = 901;
+Calibrated. Printing raw, position (0..1) and state every 200 ms. c = recalibrate
+raw=910  pos=0.99  HALF
+raw=913  pos=0.98  CLOSED
+raw=912  pos=0.98  CLOSED
+raw=909  pos=0.99  CLOSED
+raw=906  pos=0.99  CLOSED
+raw=898  pos=1.00  CLOSED
+raw=900  pos=1.00  CLOSED
+raw=912  pos=0.98  CLOSED
+raw=911  pos=0.99  CLOSED
+raw=913  pos=0.98  CLOSED
+raw=911  pos=0.99  CLOSED
+raw=913  pos=0.98  CLOSED
+raw=912  pos=0.98  CLOSED
+raw=914  pos=0.98  CLOSED
+raw=919  pos=0.97  CLOSED
+raw=919  pos=0.97  CLOSED
+raw=920  pos=0.97  CLOSED
+raw=920  pos=0.97  CLOSED
+raw=922  pos=0.97  CLOSED
+raw=926  pos=0.96  CLOSED
+raw=921  pos=0.97  CLOSED
+raw=927  pos=0.96  CLOSED
+raw=926  pos=0.96  CLOSED
+raw=927  pos=0.96  CLOSED
+raw=930  pos=0.96  CLOSED
+raw=926  pos=0.96  CLOSED
+raw=931  pos=0.96  CLOSED
+raw=931  pos=0.96  CLOSED
+raw=934  pos=0.95  CLOSED
+raw=932  pos=0.96  CLOSED
+raw=934  pos=0.95  CLOSED
+raw=936  pos=0.95  CLOSED
+raw=937  pos=0.95  CLOSED
+raw=935  pos=0.95  CLOSED
+raw=936  pos=0.95  CLOSED
+raw=936  pos=0.95  CLOSED
+raw=939  pos=0.95  CLOSED
+raw=938  pos=0.95  CLOSED
+raw=940  pos=0.95  CLOSED
+raw=938  pos=0.95  CLOSED
+raw=942  pos=0.94  CLOSED
+raw=943  pos=0.94  CLOSED
+raw=941  pos=0.94  CLOSED
+raw=943  pos=0.94  CLOSED
+raw=944  pos=0.94  CLOSED
+raw=952  pos=0.93  CLOSED
+raw=944  pos=0.94  CLOSED
+raw=945  pos=0.94  CLOSED
+raw=945  pos=0.94  CLOSED
+raw=943  pos=0.94  CLOSED
+raw=943  pos=0.94  CLOSED
+raw=945  pos=0.94  CLOSED
+raw=948  pos=0.93  CLOSED
+raw=947  pos=0.94  CLOSED
+raw=946  pos=0.94  CLOSED
+raw=944  pos=0.94  CLOSED
+raw=947  pos=0.94  CLOSED
+raw=941  pos=0.94  CLOSED
+raw=950  pos=0.93  CLOSED
+raw=964  pos=0.91  CLOSED
+raw=1047  pos=0.80  CLOSED
+raw=1190  pos=0.60  HALF
+raw=1285  pos=0.46  HALF
+raw=1393  pos=0.27  HALF
+raw=1454  pos=0.17  OPEN
+raw=1520  pos=0.06  OPEN
+raw=1575  pos=-0.04  OPEN
+raw=1585  pos=-0.05  OPEN
+raw=1599  pos=-0.08  OPEN
+raw=1595  pos=-0.07  OPEN
+raw=1593  pos=-0.07  OPEN
+raw=1590  pos=-0.06  OPEN
+raw=1586  pos=-0.06  OPEN
+raw=1585  pos=-0.05  OPEN
+raw=1583  pos=-0.05  OPEN
+raw=1581  pos=-0.05  OPEN
+raw=1577  pos=-0.04  OPEN
+raw=1572  pos=-0.03  OPEN
+raw=1568  pos=-0.03  OPEN
+raw=1564  pos=-0.02  OPEN
+raw=1566  pos=-0.02  OPEN
+raw=1556  pos=-0.01  OPEN
+raw=1548  pos=0.01  OPEN
+raw=1553  pos=-0.00  OPEN
+raw=1544  pos=0.02  OPEN
+raw=1544  pos=0.02  OPEN
+raw=1536  pos=0.03  OPEN
+raw=1523  pos=0.05  OPEN
+raw=1515  pos=0.06  OPEN
+raw=1509  pos=0.08  OPEN
+raw=1504  pos=0.08  OPEN
+raw=1503  pos=0.09  OPEN
+raw=1501  pos=0.09  OPEN
+raw=1503  pos=0.09  OPEN
+raw=1505  pos=0.08  OPEN
+raw=1503  pos=0.09  OPEN
+raw=1487  pos=0.11  OPEN
+raw=1489  pos=0.11  OPEN
+raw=1490  pos=0.11  OPEN
+raw=1489  pos=0.11  OPEN
+raw=1489  pos=0.11  OPEN
+����������������������������������������������������������������raw=1511  pos=0.07  OPEN
+raw=1513  pos=0.07  OPEN
+raw=1509  pos=0.08  OPEN
+raw=1504  pos=0.08  OPEN
+raw=1524  pos=0.05  OPEN
+raw=1524  pos=0.05  OPEN
+raw=1519  pos=0.06  OPEN
+raw=1519  pos=0.06  OPEN
+# typed 2026-12-01T11:36:29.981289 c
+Hold the finger OPEN (straight) and keep it still, then send any letter
+# typed 2026-12-01T11:36:35.283829 l
+  OPEN (straight) = 1577 counts (sd 2.4, n=50)
+Hold the finger HALF (about 45 deg at the knuckle) and keep it still, then send any letter
+# typed 2026-12-01T11:36:41.847658 l
+  HALF (about 45 deg at the knuckle) = 1225 counts (sd 11.4, n=50)
+Hold the finger CLOSED (fully bent) and keep it still, then send any letter
+# typed 2026-12-01T11:36:47.835046 l
+  CLOSED (fully bent) = 905 counts (sd 5.7, n=50)
+CAL,open=1577,half=1225,closed=905
+PASTE: const float FLEX_OPEN_RAW = 1577, FLEX_HALF_RAW = 1225, FLEX_CLOSED_RAW = 905;
+Calibrated. Printing raw, position (0..1) and state every 200 ms. c = recalibrate
+raw=912  pos=0.99  HALF
+raw=916  pos=0.98  CLOSED
+raw=918  pos=0.98  CLOSED
+raw=920  pos=0.98  CLOSED
+raw=919  pos=0.98  CLOSED
+raw=923  pos=0.97  CLOSED
+raw=927  pos=0.97  CLOSED
+raw=931  pos=0.96  CLOSED
+raw=931  pos=0.96  CLOSED
+raw=935  pos=0.95  CLOSED
+raw=930  pos=0.96  CLOSED
+raw=936  pos=0.95  CLOSED
+raw=938  pos=0.95  CLOSED
+raw=934  pos=0.95  CLOSED
+raw=938  pos=0.95  CLOSED
+raw=941  pos=0.94  CLOSED
+raw=957  pos=0.92  CLOSED
+raw=1079  pos=0.73  CLOSED
+raw=1212  pos=0.52  HALF
+raw=1349  pos=0.32  HALF
+raw=1379  pos=0.28  HALF
+raw=1373  pos=0.29  HALF
+raw=1363  pos=0.30  HALF
+raw=1358  pos=0.31  HALF
+raw=1351  pos=0.32  HALF
+raw=1352  pos=0.32  HALF
+raw=1350  pos=0.32  HALF
+raw=1345  pos=0.33  HALF
+raw=1349  pos=0.32  HALF
+raw=1447  pos=0.18  OPEN
+raw=1561  pos=0.02  OPEN
+raw=1586  pos=-0.01  OPEN
+raw=1585  pos=-0.01  OPEN
+raw=1584  pos=-0.01  OPEN
+raw=1584  pos=-0.01  OPEN
+raw=1584  pos=-0.01  OPEN
+raw=1583  pos=-0.01  OPEN
+raw=1583  pos=-0.01  OPEN
+raw=1580  pos=-0.00  OPEN
+raw=1579  pos=-0.00  OPEN
+raw=1575  pos=0.00  OPEN
+raw=1572  pos=0.01  OPEN
+raw=1579  pos=-0.00  OPEN
+raw=1564  pos=0.02  OPEN
+raw=1531  pos=0.06  OPEN
+raw=1460  pos=0.17  OPEN
+raw=1443  pos=0.19  OPEN
+raw=1476  pos=0.14  OPEN
+raw=1474  pos=0.15  OPEN
+raw=1453  pos=0.18  OPEN
+raw=1495  pos=0.12  OPEN
+raw=1526  pos=0.07  OPEN
+raw=1524  pos=0.07  OPEN
+raw=1536  pos=0.06  OPEN
+# typed 2026-12-01T11:37:02.824127 c
+Hold the finger OPEN (straight) and keep it still, then send any letter
+# typed 2026-12-01T11:37:06.285341 l
+  OPEN (straight) = 1538 counts (sd 3.8, n=50)
+Hold the finger HALF (about 45 deg at the knuckle) and keep it still, then send any letter
+# typed 2026-12-01T11:37:12.808867 l
+����������������������������������������������������������������kle) = 1234 counts (sd 3.8, n=50)
+Hold the finger CLOSED (fully bent) and keep it still, then send any letter
+# typed 2026-12-01T11:37:18.626137 l
+  CLOSED (fully bent) = 907 counts (sd 5.4, n=50)
+CAL,open=1538,half=1234,closed=907
+PASTE: const float FLEX_OPEN_RAW = 1538, FLEX_HALF_RAW = 1234, FLEX_CLOSED_RAW = 907;
+Calibrated. Printing raw, position (0..1) and state every 200 ms. c = recalibrate
+raw=915  pos=0.99  HALF
+raw=914  pos=0.99  CLOSED
+raw=919  pos=0.98  CLOSED
+raw=913  pos=0.99  CLOSED
+raw=921  pos=0.98  CLOSED
+raw=923  pos=0.98  CLOSED
+raw=925  pos=0.97  CLOSED
+raw=925  pos=0.97  CLOSED
+raw=933  pos=0.96  CLOSED
+raw=931  pos=0.96  CLOSED
+raw=930  pos=0.96  CLOSED
+raw=1054  pos=0.78  CLOSED
+raw=1309  pos=0.38  HALF
+raw=1381  pos=0.26  HALF
+raw=1392  pos=0.24  HALF
+raw=1383  pos=0.25  HALF
+raw=1377  pos=0.26  HALF
+raw=1368  pos=0.28  HALF
+raw=1365  pos=0.28  HALF
+raw=1362  pos=0.29  HALF
+raw=1427  pos=0.18  OPEN
+raw=1533  pos=0.01  OPEN
+raw=1584  pos=-0.08  OPEN
+raw=1587  pos=-0.08  OPEN
+raw=1584  pos=-0.08  OPEN
+raw=1579  pos=-0.07  OPEN
+raw=1574  pos=-0.06  OPEN
+raw=1575  pos=-0.06  OPEN
+raw=1464  pos=0.12  OPEN
+raw=1218  pos=0.53  HALF
+raw=1018  pos=0.83  CLOSED
+raw=843  pos=1.10  CLOSED
+raw=829  pos=1.12  CLOSED
+raw=854  pos=1.08  CLOSED
+raw=872  pos=1.05  CLOSED
+raw=902  pos=1.01  CLOSED
+raw=973  pos=0.90  CLOSED
+raw=1191  pos=0.57  HALF
+raw=1244  pos=0.48  HALF
+raw=1245  pos=0.48  HALF
+raw=1247  pos=0.48  HALF
+raw=1251  pos=0.47  HALF
+raw=1253  pos=0.47  HALF
+raw=1257  pos=0.46  HALF
+raw=1257  pos=0.46  HALF
+raw=1321  pos=0.36  HALF
+raw=1485  pos=0.09  OPEN
+raw=1503  pos=0.06  OPEN
+raw=1363  pos=0.29  OPEN
+raw=1151  pos=0.63  HALF
+raw=1004  pos=0.85  CLOSED
+raw=1209  pos=0.54  HALF
+# capture end 2026-12-01T11:37:33.571942

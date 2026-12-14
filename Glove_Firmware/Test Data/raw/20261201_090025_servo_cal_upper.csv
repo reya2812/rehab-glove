@@ -1,0 +1,99 @@
+# capture start 2026-12-01T09:00:25.161933 port=/dev/cu.usbserial-0001
+# typed 2026-12-01T09:00:27.895855 junk
+# unknown or busy 'junk'
+# typed 2026-12-01T09:00:30.406825 t
+# TARE upper R0=161657
+# TARE lower R0=560188
+# typed 2026-12-01T09:00:36.532701 s
+# SWEEP high side from 1500 us
+SWEEP,1500
+SWEEP,1505
+SWEEP,1510
+SWEEP,1515
+SWEEP,1520
+SWEEP,1525
+SWEEP,1530
+SWEEP,1535
+SWEEP,1540
+SWEEP,1545
+# STOP (sweep: motion seen) at 1545 us - NO PULSES
+# upper cell change -0.381 N, rate -0.91 N/s -> UNWINDS (tension fell)
+# EDGE high side: 1545
+# SWEEP low side from 1500 us
+SWEEP,1500
+# STOP (sweep: motion seen) at 1500 us - NO PULSES
+# upper cell change +0.211 N, rate +0.50 N/s -> WINDS (tension rose)
+# EDGE low side: 1500
+# SWEEP RESULT UPPER: high edge 1545 us, low edge 1500 us
+# STOP_US = 1522 us, dead band 1505..1540 us. Now check direction and speed with p1545 and p1500
+# typed 2026-12-01T09:01:07.035236 s
+# SWEEP high side from 1500 us
+SWEEP,1500
+SWEEP,1505
+SWEEP,1510
+SWEEP,1515
+SWEEP,1520
+SWEEP,1525
+SWEEP,1530
+SWEEP,1535
+SWEEP,1540
+SWEEP,1545
+# STOP (sweep: motion seen) at 1545 us - NO PULSES
+# upper cell change -0.319 N, rate -0.76 N/s -> UNWINDS (tension fell)
+# EDGE high side: 1545
+# SWEEP low side from 1500 us
+SWEEP,1500
+SWEEP,1495
+SWEEP,1490
+SWEEP,1485
+SWEEP,1480
+SWEEP,1475
+SWEEP,1470
+SWEEP,1465
+SWEEP,1460
+SWEEP,1455
+SWEEP,1450
+SWEEP,1445
+SWEEP,1440
+SWEEP,1435
+# STOP (sweep: motion seen) at 1435 us - NO PULSES
+# upper cell change +0.767 N, rate +1.83 N/s -> WINDS (tension rose)
+# EDGE low side: 1435
+# SWEEP RESULT UPPER: high edge 1545 us, low edge 1435 us
+# STOP_US = 1490 us, dead band 1440..1540 us. Now check direction and speed with p1545 and p1435
+# typed 2026-12-01T09:01:24.563300 p1435
+# RUN 1435 us for 1000 ms
+# STOP (tension cap) at 1435 us - NO PULSES
+# upper cell change +1.282 N, rate +1.58 N/s -> WINDS (tension rose)
+# typed 2026-12-01T09:01:29.072016 p1545
+# RUN 1545 us for 1000 ms
+# STOP (time) at 1545 us - NO PULSES
+# upper cell change -1.925 N, rate -1.89 N/s -> UNWINDS (tension fell)
+# typed 2026-12-01T09:01:40.894398 p1547
+# RUN 1547 us for 1000 ms
+# STOP (time) at 1547 us - NO PULSES
+# upper cell change -0.069 N, rate -0.07 N/s -> UNWINDS (tension fell)
+# typed 2026-12-01T09:01:44.485211 p1549
+# RUN 1549 us for 1000 ms
+# STOP (time) at 1549 us - NO PULSES
+# upper cell change -0.076 N, rate -0.07 N/s -> UNWINDS (tension fell)
+# typed 2026-12-01T09:01:49.448930 p1550
+# RUN 1550 us for 1000 ms
+# STOP (time) at 1550 us - NO PULSES
+# upper cell change -0.170 N, rate -0.17 N/s -> UNWINDS (tension fell)
+# typed 2026-12-01T09:01:58.895732 p1435
+# RUN 1435 us for 1000 ms
+# STOP (time) at 1435 us - NO PULSES
+# upper cell change +0.260 N, rate +0.26 N/s -> WINDS (tension rose)
+# typed 2026-12-01T09:02:02.018223 p1435
+����������������������������������������������������������������# STOP (time) at 1435 us - NO PULSES
+# upper cell change +0.033 N, rate +0.03 N/s -> no change
+# typed 2026-12-01T09:02:05.564923 p1435
+# RUN 1435 us for 1000 ms
+# STOP (time) at 1435 us - NO PULSES
+# upper cell change +0.087 N, rate +0.09 N/s -> WINDS (tension rose)
+# typed 2026-12-01T09:02:09.853851 p1555
+# RUN 1555 us for 1000 ms
+# STOP (time) at 1555 us - NO PULSES
+# upper cell change -0.239 N, rate -0.23 N/s -> UNWINDS (tension fell)
+# capture end 2026-12-01T09:03:28.101485

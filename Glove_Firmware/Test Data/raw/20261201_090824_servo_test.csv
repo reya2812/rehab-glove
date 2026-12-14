@@ -1,0 +1,1102 @@
+# capture start 2026-12-01T09:08:24.165339 port=/dev/cu.usbserial-0001
+# typed 2026-12-01T09:08:28.023300 junk
+# typed 2026-12-01T09:08:31.256127 t
+# TARE upper R0=154830
+# TARE lower R0=557944
+# typed 2026-12-01T09:08:39.468283 1
+# RUN upper servo (D33) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,-0.002
+F,37,lower,-0.001
+F,62,upper,-0.003
+F,127,lower,-0.001
+F,152,upper,-0.006
+F,217,lower,-0.002
+F,242,upper,-0.002
+F,307,lower,-0.001
+F,331,upper,-0.002
+F,397,lower,0.001
+F,421,upper,-0.002
+F,487,lower,0.000
+F,511,upper,-0.001
+F,577,lower,0.000
+F,600,upper,-0.001
+F,668,lower,-0.001
+F,690,upper,-0.001
+F,758,lower,-0.002
+F,779,upper,-0.002
+F,848,lower,-0.003
+F,869,upper,-0.003
+F,938,lower,-0.001
+F,959,upper,-0.003
+# STOP (time) F upper -0.00 N, lower -0.00 N - NO PULSES
+# upper WIND: upper cell change +0.003 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:08:44.673315 1
+# RUN upper servo (D33) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,1,upper,-0.004
+F,1,lower,-0.002
+F,37,upper,-0.002
+F,41,lower,-0.003
+F,127,upper,0.011
+F,131,lower,-0.002
+F,216,upper,0.124
+F,221,lower,0.002
+F,306,upper,0.267
+F,311,lower,0.006
+F,396,upper,0.345
+F,401,lower,0.005
+F,485,upper,0.405
+F,491,lower,0.001
+F,575,upper,0.478
+F,581,lower,0.000
+F,665,upper,0.491
+F,672,lower,-0.000
+F,754,upper,0.492
+F,762,lower,-0.001
+F,844,upper,0.538
+F,852,lower,-0.002
+F,933,upper,0.621
+F,942,lower,-0.003
+# STOP (time) F upper +0.62 N, lower -0.00 N - NO PULSES
+# upper WIND: upper cell change +0.623 N -> OK, as expected
+# typed 2026-12-01T09:08:47.099293 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,1,upper,0.645
+F,1,lower,-0.003
+F,31,upper,0.640
+F,48,lower,-0.003
+F,121,upper,0.639
+F,139,lower,-0.001
+F,211,upper,0.637
+F,229,lower,-0.000
+F,300,upper,0.630
+F,319,lower,0.001
+F,390,upper,0.625
+F,409,lower,-0.004
+F,479,upper,0.625
+F,499,lower,-0.005
+F,569,upper,0.621
+F,589,lower,-0.001
+F,659,upper,0.617
+F,679,lower,-0.001
+F,748,upper,0.617
+F,770,lower,0.000
+F,838,upper,0.619
+F,860,lower,-0.001
+F,928,upper,0.618
+F,950,lower,-0.001
+# STOP (time) F upper +0.62 N, lower -0.00 N - NO PULSES
+# lower WIND: lower cell change +0.002 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:08:49.507918 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.588
+F,1,lower,-0.001
+F,42,upper,0.588
+F,73,lower,-0.004
+F,132,upper,0.587
+F,163,lower,-0.000
+F,222,upper,0.587
+F,253,lower,-0.000
+F,311,upper,0.585
+F,344,lower,-0.001
+F,401,upper,0.587
+F,434,lower,-0.002
+F,490,upper,0.586
+F,524,lower,-0.002
+F,580,upper,0.586
+F,614,lower,-0.003
+F,670,upper,0.585
+F,704,lower,-0.003
+F,759,upper,0.585
+F,794,lower,-0.003
+F,849,upper,0.584
+F,884,lower,-0.001
+F,939,upper,0.584
+F,975,lower,-0.002
+# STOP (time) F upper +0.58 N, lower -0.00 N - NO PULSES
+# lower WIND: lower cell change -0.002 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:08:51.114342 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,1,upper,0.576
+F,1,lower,-0.002
+F,50,upper,0.576
+F,90,lower,-0.002
+F,139,upper,0.575
+F,180,lower,-0.002
+F,229,upper,0.570
+F,270,lower,-0.001
+F,319,upper,0.568
+F,360,lower,-0.001
+F,408,upper,0.568
+F,450,lower,-0.004
+F,498,upper,0.565
+F,540,lower,-0.004
+F,587,upper,0.565
+F,631,lower,-0.006
+F,677,upper,0.567
+F,721,lower,-0.003
+F,767,upper,0.565
+F,811,lower,-0.003
+F,856,upper,0.561
+F,901,lower,-0.004
+F,946,upper,0.562
+F,991,lower,-0.003
+# STOP (time) F upper +0.56 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change -0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:08:53.386099 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,1,lower,-0.002
+F,18,upper,0.558
+F,71,lower,-0.000
+F,108,upper,0.555
+F,162,lower,-0.001
+F,198,upper,0.557
+F,252,lower,-0.001
+F,287,upper,0.557
+F,342,lower,-0.001
+F,377,upper,0.552
+F,432,lower,-0.001
+F,467,upper,0.551
+F,522,lower,-0.003
+F,556,upper,0.550
+F,612,lower,-0.005
+F,646,upper,0.550
+F,702,lower,-0.004
+F,736,upper,0.549
+F,793,lower,-0.002
+F,825,upper,0.553
+F,883,lower,-0.002
+F,915,upper,0.557
+F,973,lower,0.001
+# STOP (time) F upper +0.56 N, lower +0.00 N - NO PULSES
+# lower UNWIND: lower cell change +0.005 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:08:55.241507 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.551
+F,18,lower,-0.002
+F,45,upper,0.550
+F,108,lower,-0.000
+F,134,upper,0.549
+F,199,lower,-0.001
+F,224,upper,0.548
+F,289,lower,-0.002
+F,314,upper,0.547
+F,379,lower,-0.005
+F,403,upper,0.550
+F,469,lower,-0.005
+F,493,upper,0.551
+F,559,lower,-0.005
+F,583,upper,0.554
+F,649,lower,-0.002
+F,672,upper,0.557
+F,739,lower,0.000
+F,762,upper,0.556
+F,829,lower,-0.001
+F,851,upper,0.552
+F,920,lower,-0.002
+F,941,upper,0.553
+# STOP (time) F upper +0.55 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change +0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:08:56.935819 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.544
+F,0,lower,-0.002
+F,37,lower,-0.001
+F,54,upper,0.543
+F,127,lower,-0.003
+F,143,upper,0.539
+F,217,lower,-0.005
+F,233,upper,0.538
+F,307,lower,-0.005
+F,323,upper,0.537
+F,397,lower,-0.004
+F,412,upper,0.539
+F,488,lower,-0.002
+F,502,upper,0.542
+F,578,lower,-0.003
+F,592,upper,0.538
+F,668,lower,-0.004
+F,681,upper,0.537
+F,758,lower,-0.005
+F,771,upper,0.537
+F,848,lower,-0.005
+F,860,upper,0.537
+F,938,lower,-0.005
+F,950,upper,0.538
+# STOP (time) F upper +0.54 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:08:58.673861 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,12,lower,-0.003
+F,19,upper,0.532
+F,102,lower,-0.005
+F,108,upper,0.531
+F,192,lower,-0.006
+F,198,upper,0.533
+F,282,lower,-0.007
+F,288,upper,0.531
+F,372,lower,-0.005
+F,377,upper,0.530
+F,462,lower,-0.004
+F,467,upper,0.531
+F,552,lower,-0.002
+F,557,upper,0.529
+F,643,lower,-0.003
+F,646,upper,0.529
+F,733,lower,-0.003
+F,736,upper,0.531
+F,823,lower,-0.005
+F,825,upper,0.534
+F,913,lower,-0.004
+F,915,upper,0.531
+# STOP (time) F upper +0.53 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change -0.000 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:00.360931 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.526
+F,1,lower,-0.006
+F,35,upper,0.525
+F,37,lower,-0.006
+F,124,upper,0.527
+F,127,lower,-0.003
+F,214,upper,0.525
+F,218,lower,-0.003
+F,304,upper,0.524
+F,308,lower,-0.002
+F,393,upper,0.525
+F,398,lower,-0.002
+F,483,upper,0.526
+F,488,lower,-0.003
+F,573,upper,0.528
+F,578,lower,-0.003
+F,662,upper,0.526
+F,668,lower,-0.003
+F,752,upper,0.525
+F,758,lower,-0.002
+F,841,upper,0.525
+F,849,lower,-0.004
+F,931,upper,0.524
+F,939,lower,-0.003
+# STOP (time) F upper +0.52 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change -0.000 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:02.046263 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,1,upper,0.520
+F,1,lower,-0.004
+F,53,upper,0.518
+F,65,lower,-0.003
+F,142,upper,0.517
+F,155,lower,-0.003
+F,232,upper,0.520
+F,245,lower,-0.005
+F,322,upper,0.520
+F,335,lower,-0.004
+F,411,upper,0.517
+F,426,lower,-0.005
+F,501,upper,0.514
+F,516,lower,-0.006
+F,591,upper,0.514
+F,606,lower,-0.005
+F,680,upper,0.513
+F,696,lower,-0.006
+F,770,upper,0.514
+F,786,lower,-0.007
+F,860,upper,0.514
+F,876,lower,-0.006
+F,949,upper,0.512
+F,967,lower,-0.005
+# STOP (time) F upper +0.51 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:03.683980 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,lower,-0.007
+F,28,upper,0.515
+F,50,lower,-0.006
+F,118,upper,0.515
+F,140,lower,-0.002
+F,207,upper,0.515
+F,230,lower,-0.005
+F,297,upper,0.514
+F,320,lower,-0.004
+F,387,upper,0.515
+F,410,lower,-0.004
+F,476,upper,0.513
+F,500,lower,-0.007
+F,566,upper,0.513
+F,591,lower,-0.007
+F,656,upper,0.515
+F,681,lower,-0.005
+F,745,upper,0.515
+F,771,lower,-0.004
+F,835,upper,0.516
+F,861,lower,-0.002
+F,925,upper,0.519
+F,951,lower,-0.006
+# STOP (time) F upper +0.52 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.002 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:05.304234 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,lower,-0.007
+F,22,upper,0.521
+F,52,lower,-0.005
+F,111,upper,0.522
+F,142,lower,-0.004
+F,201,upper,0.522
+F,233,lower,-0.006
+F,290,upper,0.523
+F,323,lower,-0.004
+F,380,upper,0.526
+F,413,lower,-0.003
+F,470,upper,0.526
+F,503,lower,-0.003
+F,559,upper,0.525
+F,593,lower,-0.002
+F,649,upper,0.526
+F,683,lower,-0.002
+F,739,upper,0.525
+F,773,lower,-0.003
+F,828,upper,0.522
+F,864,lower,-0.005
+F,918,upper,0.524
+F,954,lower,-0.004
+# STOP (time) F upper +0.52 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change +0.002 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:07.082695 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.524
+F,0,lower,-0.004
+F,35,upper,0.522
+F,76,lower,-0.003
+F,125,upper,0.521
+F,166,lower,-0.004
+F,214,upper,0.521
+F,256,lower,-0.006
+F,304,upper,0.520
+F,347,lower,-0.004
+F,394,upper,0.521
+F,437,lower,-0.006
+F,483,upper,0.519
+F,527,lower,-0.006
+F,573,upper,0.520
+F,617,lower,-0.005
+F,663,upper,0.521
+F,707,lower,-0.006
+F,752,upper,0.521
+F,797,lower,-0.008
+F,842,upper,0.520
+F,887,lower,-0.009
+F,932,upper,0.521
+F,978,lower,-0.006
+# STOP (time) F upper +0.52 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.000 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:08.811079 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,lower,-0.006
+F,10,upper,0.520
+F,61,lower,-0.004
+F,100,upper,0.520
+F,151,lower,-0.003
+F,189,upper,0.515
+F,241,lower,-0.003
+F,279,upper,0.512
+F,331,lower,-0.005
+F,369,upper,0.514
+F,421,lower,-0.005
+F,458,upper,0.514
+F,512,lower,-0.006
+F,548,upper,0.511
+F,602,lower,-0.004
+F,638,upper,0.510
+F,692,lower,-0.004
+F,727,upper,0.509
+F,782,lower,-0.006
+F,817,upper,0.509
+F,872,lower,-0.007
+F,907,upper,0.508
+F,962,lower,-0.008
+F,996,upper,0.508
+# STOP (time) F upper +0.51 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:10.643561 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.505
+F,0,lower,-0.003
+F,31,lower,-0.001
+F,59,upper,0.505
+F,121,lower,-0.001
+F,149,upper,0.507
+F,211,lower,0.001
+F,239,upper,0.504
+F,301,lower,0.000
+F,328,upper,0.500
+F,391,lower,-0.002
+F,418,upper,0.499
+F,481,lower,-0.005
+F,508,upper,0.501
+F,571,lower,-0.006
+F,597,upper,0.498
+F,662,lower,-0.006
+F,687,upper,0.493
+F,752,lower,-0.008
+F,777,upper,0.494
+F,842,lower,-0.004
+F,866,upper,0.497
+F,932,lower,-0.005
+F,956,upper,0.494
+# STOP (time) F upper +0.49 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change -0.002 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:12.410823 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.498
+F,0,lower,-0.006
+F,66,lower,-0.007
+F,85,upper,0.499
+F,157,lower,-0.005
+F,175,upper,0.499
+F,247,lower,-0.005
+F,264,upper,0.497
+F,337,lower,-0.006
+F,354,upper,0.497
+F,427,lower,-0.008
+F,444,upper,0.495
+F,517,lower,-0.008
+F,533,upper,0.494
+F,607,lower,-0.006
+F,623,upper,0.493
+F,697,lower,-0.004
+F,713,upper,0.494
+F,788,lower,-0.006
+F,802,upper,0.493
+F,878,lower,-0.005
+F,892,upper,0.496
+F,968,lower,-0.003
+F,981,upper,0.494
+# STOP (time) F upper +0.49 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change +0.004 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:14.132293 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,1,upper,0.491
+F,1,lower,-0.008
+F,58,lower,-0.006
+F,67,upper,0.491
+F,148,lower,-0.004
+F,157,upper,0.490
+F,238,lower,-0.004
+F,246,upper,0.488
+F,328,lower,-0.008
+F,336,upper,0.490
+F,419,lower,-0.009
+F,426,upper,0.492
+F,509,lower,-0.009
+F,515,upper,0.495
+F,599,lower,-0.007
+F,605,upper,0.498
+F,689,lower,-0.007
+F,695,upper,0.497
+F,779,lower,-0.008
+F,784,upper,0.498
+F,869,lower,-0.009
+F,874,upper,0.500
+F,959,lower,-0.007
+F,963,upper,0.499
+# STOP (time) F upper +0.50 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change +0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:16.016508 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,1,upper,0.501
+F,1,lower,-0.006
+F,65,upper,0.499
+F,67,lower,-0.005
+F,155,upper,0.494
+F,157,lower,-0.003
+F,245,upper,0.496
+F,247,lower,-0.001
+F,334,upper,0.497
+F,337,lower,-0.001
+F,424,upper,0.498
+F,428,lower,0.000
+F,514,upper,0.499
+F,518,lower,-0.003
+F,603,upper,0.499
+F,608,lower,-0.005
+F,693,upper,0.499
+F,698,lower,-0.006
+F,782,upper,0.500
+F,788,lower,-0.005
+F,872,upper,0.500
+F,878,lower,-0.008
+F,962,upper,0.498
+F,968,lower,-0.004
+# STOP (time) F upper +0.50 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change +0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:17.834838 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.491
+F,0,lower,-0.007
+F,39,upper,0.492
+F,51,lower,-0.008
+F,129,upper,0.495
+F,141,lower,-0.008
+F,218,upper,0.496
+F,231,lower,-0.008
+F,308,upper,0.494
+F,321,lower,-0.006
+F,398,upper,0.494
+F,411,lower,-0.006
+F,487,upper,0.496
+F,502,lower,-0.008
+F,577,upper,0.496
+F,592,lower,-0.008
+F,667,upper,0.495
+F,682,lower,-0.004
+F,756,upper,0.496
+F,772,lower,-0.006
+F,846,upper,0.496
+F,862,lower,-0.008
+F,935,upper,0.494
+F,952,lower,-0.008
+# STOP (time) F upper +0.49 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.001 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:19.717451 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,1,upper,0.496
+F,1,lower,-0.004
+F,39,upper,0.492
+F,62,lower,-0.006
+F,129,upper,0.492
+F,152,lower,-0.008
+F,219,upper,0.495
+F,242,lower,-0.007
+F,308,upper,0.494
+F,332,lower,-0.008
+F,398,upper,0.494
+F,422,lower,-0.006
+F,488,upper,0.492
+F,513,lower,-0.002
+F,577,upper,0.492
+F,603,lower,-0.003
+F,667,upper,0.492
+F,693,lower,-0.005
+F,757,upper,0.488
+F,783,lower,-0.006
+F,846,upper,0.490
+F,873,lower,-0.004
+F,936,upper,0.493
+F,963,lower,-0.002
+# STOP (time) F upper +0.49 N, lower -0.00 N - NO PULSES
+# lower UNWIND: lower cell change +0.002 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:21.445689 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,lower,0.000
+F,14,upper,0.488
+F,45,lower,0.001
+F,103,upper,0.488
+F,136,lower,-0.001
+F,193,upper,0.489
+F,226,lower,-0.005
+F,282,upper,0.490
+F,316,lower,-0.008
+F,372,upper,0.487
+F,406,lower,-0.006
+F,462,upper,0.484
+F,496,lower,-0.006
+F,551,upper,0.485
+F,586,lower,-0.005
+F,641,upper,0.483
+F,676,lower,-0.006
+F,731,upper,0.484
+F,767,lower,-0.008
+F,820,upper,0.487
+F,857,lower,-0.008
+F,910,upper,0.483
+F,947,lower,-0.007
+F,999,upper,0.479
+# STOP (time) F upper +0.48 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.004 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:23.287760 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.482
+F,0,lower,-0.007
+F,34,upper,0.482
+F,76,lower,-0.007
+F,123,upper,0.484
+F,167,lower,-0.006
+F,213,upper,0.484
+F,257,lower,-0.007
+F,303,upper,0.484
+F,347,lower,-0.007
+F,392,upper,0.487
+F,437,lower,-0.006
+F,482,upper,0.486
+F,527,lower,-0.004
+F,572,upper,0.487
+F,617,lower,-0.004
+F,661,upper,0.484
+F,707,lower,-0.005
+F,751,upper,0.479
+F,798,lower,-0.005
+F,841,upper,0.476
+F,888,lower,-0.006
+F,930,upper,0.478
+F,978,lower,-0.006
+# STOP (time) F upper +0.48 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.002 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:38.218862 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,1,lower,-0.009
+F,2,upper,0.431
+F,39,lower,-0.007
+F,92,upper,0.429
+F,129,lower,-0.004
+F,182,upper,0.427
+F,219,lower,-0.004
+F,271,upper,0.427
+F,309,lower,-0.005
+F,361,upper,0.431
+F,399,lower,-0.005
+F,451,upper,0.438
+F,489,lower,-0.006
+F,540,upper,0.438
+F,580,lower,-0.008
+F,630,upper,0.433
+F,670,lower,-0.008
+F,720,upper,0.437
+F,760,lower,-0.009
+F,809,upper,0.443
+F,850,lower,-0.006
+F,899,upper,0.444
+F,940,lower,-0.006
+F,988,upper,0.445
+# STOP (time) F upper +0.44 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.000 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:40.802720 4
+����������������������������������������������������������������t 1550 us for 1000 ms, cap 2.0 N
+F,1,lower,-0.009
+F,19,upper,0.441
+F,70,lower,-0.009
+F,109,upper,0.440
+F,160,lower,-0.009
+F,198,upper,0.440
+F,250,lower,-0.007
+F,288,upper,0.441
+F,340,lower,-0.005
+F,377,upper,0.437
+F,430,lower,-0.004
+F,467,upper,0.435
+F,520,lower,-0.008
+F,557,upper,0.435
+F,611,lower,-0.008
+F,646,upper,0.435
+F,701,lower,-0.008
+F,736,upper,0.438
+F,791,lower,-0.008
+F,826,upper,0.439
+F,881,lower,-0.009
+F,915,upper,0.437
+F,971,lower,-0.008
+# STOP (time) F upper +0.44 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change -0.000 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:45.856074 4
+# RUN lower servo (D32) UNWIND at 1550 us for 1000 ms, cap 2.0 N
+F,0,upper,0.444
+F,0,lower,-0.011
+F,63,lower,-0.011
+F,74,upper,0.445
+F,154,lower,-0.014
+F,163,upper,0.445
+F,244,lower,-0.014
+F,253,upper,0.445
+F,334,lower,-0.013
+F,343,upper,0.445
+F,424,lower,-0.007
+F,432,upper,0.439
+F,514,lower,0.004
+F,522,upper,0.435
+F,604,lower,0.008
+F,611,upper,0.436
+F,694,lower,0.002
+F,701,upper,0.438
+F,785,lower,-0.003
+F,791,upper,0.438
+F,875,lower,-0.008
+F,880,upper,0.436
+F,965,lower,-0.009
+F,970,upper,0.433
+# STOP (time) F upper +0.43 N, lower -0.01 N - NO PULSES
+# lower UNWIND: lower cell change +0.005 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:53.157746 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.423
+F,1,lower,0.010
+F,33,upper,0.421
+F,64,lower,0.010
+F,122,upper,0.421
+F,154,lower,0.010
+F,212,upper,0.424
+F,244,lower,0.010
+F,301,upper,0.426
+F,334,lower,0.009
+F,391,upper,0.426
+F,424,lower,0.008
+F,481,upper,0.424
+F,514,lower,0.011
+F,570,upper,0.423
+F,604,lower,0.011
+F,660,upper,0.424
+F,695,lower,0.010
+F,750,upper,0.425
+F,785,lower,0.010
+F,839,upper,0.425
+F,875,lower,0.010
+F,929,upper,0.426
+F,965,lower,0.010
+# STOP (time) F upper +0.43 N, lower +0.01 N - NO PULSES
+# lower WIND: lower cell change -0.000 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:55.404086 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,lower,0.011
+F,26,upper,0.431
+F,70,lower,0.011
+F,116,upper,0.430
+F,160,lower,0.011
+F,206,upper,0.428
+F,250,lower,0.011
+F,295,upper,0.428
+F,340,lower,0.011
+F,385,upper,0.427
+F,431,lower,0.012
+F,474,upper,0.429
+F,521,lower,0.012
+F,564,upper,0.427
+F,611,lower,0.011
+F,654,upper,0.430
+F,701,lower,0.011
+F,743,upper,0.432
+F,791,lower,0.011
+F,833,upper,0.430
+F,881,lower,0.013
+F,923,upper,0.428
+F,971,lower,0.015
+# STOP (time) F upper +0.43 N, lower +0.02 N - NO PULSES
+# lower WIND: lower cell change +0.004 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:09:57.465187 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,lower,0.013
+F,27,upper,0.427
+F,82,lower,0.012
+F,116,upper,0.424
+F,172,lower,0.012
+F,206,upper,0.427
+F,262,lower,0.015
+F,296,upper,0.428
+F,352,lower,0.015
+F,385,upper,0.428
+F,443,lower,0.011
+F,475,upper,0.427
+F,533,lower,0.008
+F,564,upper,0.422
+F,623,lower,0.008
+F,654,upper,0.421
+F,713,lower,0.008
+F,744,upper,0.422
+F,803,lower,0.010
+F,833,upper,0.420
+F,893,lower,0.007
+F,923,upper,0.418
+F,983,lower,0.007
+# STOP (time) F upper +0.42 N, lower +0.01 N - NO PULSES
+# lower WIND: lower cell change -0.004 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:10:00.251957 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,1,lower,0.011
+F,19,upper,0.422
+F,90,lower,0.008
+F,109,upper,0.424
+F,180,lower,0.008
+F,198,upper,0.424
+F,271,lower,0.011
+F,288,upper,0.421
+F,361,lower,0.010
+F,378,upper,0.418
+F,451,lower,0.008
+F,467,upper,0.418
+F,541,lower,0.010
+F,557,upper,0.415
+F,631,lower,0.010
+F,647,upper,0.412
+F,721,lower,0.010
+F,736,upper,0.415
+F,811,lower,0.009
+F,826,upper,0.417
+F,902,lower,0.012
+F,915,upper,0.413
+F,992,lower,0.012
+# STOP (time) F upper +0.41 N, lower +0.01 N - NO PULSES
+# lower WIND: lower cell change +0.000 N -> no change (string slack, or servo did not move)
+# typed 2026-12-01T09:10:02.532324 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.419
+F,0,lower,0.034
+F,63,lower,0.037
+F,68,upper,0.418
+F,153,lower,0.037
+F,158,upper,0.417
+F,243,lower,0.035
+F,248,upper,0.416
+F,333,lower,0.038
+F,337,upper,0.415
+F,423,lower,0.051
+F,427,upper,0.415
+F,513,lower,0.063
+F,516,upper,0.415
+F,603,lower,0.063
+F,606,upper,0.414
+F,694,lower,0.068
+F,696,upper,0.414
+F,784,lower,0.078
+F,785,upper,0.414
+F,874,lower,0.090
+F,875,upper,0.413
+F,964,lower,0.108
+F,965,upper,0.413
+# STOP (time) F upper +0.41 N, lower +0.11 N - NO PULSES
+# lower WIND: lower cell change +0.071 N -> OK, as expected
+# typed 2026-12-01T09:10:04.619190 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.416
+F,1,lower,0.099
+F,24,upper,0.419
+F,30,lower,0.093
+F,113,upper,0.420
+F,120,lower,0.084
+F,203,upper,0.420
+F,210,lower,0.073
+F,293,upper,0.418
+F,300,lower,0.092
+F,382,upper,0.416
+F,390,lower,0.128
+F,472,upper,0.417
+F,480,lower,0.143
+F,561,upper,0.417
+F,571,lower,0.138
+F,651,upper,0.419
+F,661,lower,0.148
+F,741,upper,0.419
+F,751,lower,0.187
+F,830,upper,0.419
+F,841,lower,0.209
+F,920,upper,0.421
+F,931,lower,0.224
+# STOP (time) F upper +0.42 N, lower +0.22 N - NO PULSES
+# lower WIND: lower cell change +0.127 N -> OK, as expected
+# typed 2026-12-01T09:10:06.598252 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.420
+F,0,lower,0.195
+F,35,upper,0.419
+F,53,lower,0.232
+F,125,upper,0.418
+F,143,lower,0.240
+F,215,upper,0.418
+F,233,lower,0.230
+F,304,upper,0.417
+F,323,lower,0.243
+F,394,upper,0.419
+F,413,lower,0.256
+F,484,upper,0.422
+F,503,lower,0.241
+F,573,upper,0.427
+F,594,lower,0.184
+F,663,upper,0.423
+F,684,lower,0.183
+F,752,upper,0.419
+F,774,lower,0.225
+F,842,upper,0.420
+F,864,lower,0.268
+F,932,upper,0.421
+F,954,lower,0.292
+����������������������������������������������������������������ower +0.29 N - NO PULSES
+# lower WIND: lower cell change +0.096 N -> OK, as expected
+# typed 2026-12-01T09:10:09.262792 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.422
+F,0,lower,0.125
+F,40,upper,0.421
+F,73,lower,0.144
+F,130,upper,0.421
+F,163,lower,0.176
+F,219,upper,0.419
+F,253,lower,0.173
+F,309,upper,0.420
+F,343,lower,0.140
+F,399,upper,0.422
+F,433,lower,0.124
+F,488,upper,0.421
+F,523,lower,0.142
+F,578,upper,0.421
+F,614,lower,0.162
+F,667,upper,0.422
+F,704,lower,0.176
+F,757,upper,0.424
+F,794,lower,0.188
+F,847,upper,0.425
+F,884,lower,0.207
+F,936,upper,0.426
+F,974,lower,0.222
+# STOP (time) F upper +0.43 N, lower +0.22 N - NO PULSES
+# lower WIND: lower cell change +0.109 N -> OK, as expected
+# typed 2026-12-01T09:10:11.645583 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,lower,0.231
+F,7,upper,0.421
+F,53,lower,0.238
+F,97,upper,0.421
+F,143,lower,0.220
+F,186,upper,0.420
+F,234,lower,0.233
+F,276,upper,0.416
+F,324,lower,0.273
+F,366,upper,0.415
+F,414,lower,0.293
+F,455,upper,0.414
+F,504,lower,0.307
+F,545,upper,0.411
+F,594,lower,0.309
+F,635,upper,0.412
+F,684,lower,0.325
+F,724,upper,0.414
+F,774,lower,0.351
+F,814,upper,0.415
+F,865,lower,0.376
+F,903,upper,0.415
+F,955,lower,0.384
+F,993,upper,0.415
+# STOP (time) F upper +0.42 N, lower +0.38 N - NO PULSES
+# lower WIND: lower cell change +0.167 N -> OK, as expected
+# typed 2026-12-01T09:10:13.923134 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.406
+F,29,lower,0.441
+F,59,upper,0.402
+F,119,lower,0.420
+F,149,upper,0.395
+F,209,lower,0.348
+F,239,upper,0.393
+F,299,lower,0.387
+F,328,upper,0.392
+F,389,lower,0.403
+F,418,upper,0.392
+F,479,lower,0.393
+F,507,upper,0.389
+F,569,lower,0.370
+F,597,upper,0.390
+F,660,lower,0.324
+F,687,upper,0.390
+F,750,lower,0.294
+F,776,upper,0.385
+F,840,lower,0.256
+F,866,upper,0.386
+F,930,lower,0.268
+F,956,upper,0.386
+# STOP (time) F upper +0.39 N, lower +0.27 N - NO PULSES
+# lower WIND: lower cell change -0.094 N -> OPPOSITE of expected - swap WIND/UNWIND values!
+# typed 2026-12-01T09:10:16.296152 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,1,upper,0.390
+F,1,lower,0.265
+F,70,lower,0.267
+F,87,upper,0.390
+F,160,lower,0.293
+F,177,upper,0.387
+F,250,lower,0.324
+F,266,upper,0.385
+F,341,lower,0.339
+F,356,upper,0.384
+F,431,lower,0.290
+F,446,upper,0.383
+F,521,lower,0.256
+F,535,upper,0.383
+F,611,lower,0.241
+F,625,upper,0.384
+F,701,lower,0.216
+F,715,upper,0.387
+F,791,lower,0.201
+F,804,upper,0.389
+F,881,lower,0.158
+F,894,upper,0.390
+F,972,lower,0.200
+F,983,upper,0.388
+# STOP (time) F upper +0.39 N, lower +0.20 N - NO PULSES
+# lower WIND: lower cell change -0.074 N -> OPPOSITE of expected - swap WIND/UNWIND values!
+# typed 2026-12-01T09:10:19.158001 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,22,lower,0.123
+F,23,upper,0.389
+F,112,lower,0.128
+F,113,upper,0.387
+F,203,lower,0.159
+F,203,upper,0.388
+F,292,upper,0.388
+F,293,lower,0.180
+F,382,upper,0.387
+F,383,lower,0.219
+F,472,upper,0.389
+F,473,lower,0.329
+F,561,upper,0.390
+F,563,lower,0.410
+F,651,upper,0.386
+F,653,lower,0.496
+F,740,upper,0.380
+F,743,lower,0.633
+F,830,upper,0.377
+F,833,lower,0.748
+F,920,upper,0.368
+F,924,lower,0.704
+# STOP (time) F upper +0.37 N, lower +0.70 N - NO PULSES
+# lower WIND: lower cell change +0.580 N -> OK, as expected
+# typed 2026-12-01T09:10:21.458168 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.372
+F,0,lower,0.373
+F,53,upper,0.372
+F,65,lower,0.376
+F,142,upper,0.369
+F,155,lower,0.546
+F,232,upper,0.368
+F,245,lower,0.788
+F,321,upper,0.366
+F,335,lower,0.712
+F,411,upper,0.358
+F,425,lower,0.852
+F,501,upper,0.349
+F,515,lower,0.936
+F,590,upper,0.340
+F,606,lower,1.050
+F,680,upper,0.331
+F,696,lower,1.153
+F,770,upper,0.321
+F,786,lower,1.253
+F,859,upper,0.303
+F,876,lower,1.332
+F,949,upper,0.289
+F,966,lower,1.446
+# STOP (time) F upper +0.29 N, lower +1.45 N - NO PULSES
+# lower WIND: lower cell change +1.071 N -> OK, as expected
+# typed 2026-12-01T09:10:24.683541 3
+# RUN lower servo (D32) WIND at 1435 us for 1000 ms, cap 2.0 N
+F,0,upper,0.270
+F,0,lower,1.417
+F,54,upper,0.269
+F,85,lower,1.440
+F,144,upper,0.272
+F,175,lower,1.733
+F,233,upper,0.272
+F,265,lower,1.425
+F,323,upper,0.272
+F,355,lower,1.241
+F,413,upper,0.270
+F,445,lower,1.876
+F,502,upper,0.267
+F,535,lower,2.028
+# STOP (tension cap) F upper +0.27 N, lower +2.03 N - NO PULSES
+# lower WIND: lower cell change +0.603 N -> OK, as expected
+# capture end 2026-12-01T09:10:30.980972

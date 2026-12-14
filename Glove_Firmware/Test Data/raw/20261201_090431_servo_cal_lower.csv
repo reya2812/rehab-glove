@@ -1,0 +1,107 @@
+# capture start 2026-12-01T09:04:31.157940 port=/dev/cu.usbserial-0001
+# typed 2026-12-01T09:04:33.714697 junk
+# unknown or busy 'junk'
+# typed 2026-12-01T09:05:43.738409 t
+����������������������������������������������������������������# TARE lower R0=559394
+# typed 2026-12-01T09:06:02.327617 s
+# SWEEP high side from 1500 us
+SWEEP,1500
+SWEEP,1505
+SWEEP,1510
+SWEEP,1515
+SWEEP,1520
+# STOP (sweep: motion seen) at 1520 us - NO PULSES
+# lower cell change -0.064 N, rate -0.15 N/s -> UNWINDS (tension fell)
+# EDGE high side: 1520
+# SWEEP low side from 1500 us
+SWEEP,1500
+SWEEP,1495
+SWEEP,1490
+SWEEP,1485
+SWEEP,1480
+SWEEP,1475
+SWEEP,1470
+SWEEP,1465
+SWEEP,1460
+SWEEP,1455
+SWEEP,1450
+SWEEP,1445
+SWEEP,1440
+SWEEP,1435
+# STOP (sweep: motion seen) at 1435 us - NO PULSES
+# lower cell change +0.088 N, rate +0.21 N/s -> WINDS (tension rose)
+# EDGE low side: 1435
+# SWEEP RESULT LOWER: high edge 1520 us, low edge 1435 us
+# STOP_US = 1477 us, dead band 1440..1515 us. Now check direction and speed with p1520 and p1435
+# typed 2026-12-01T09:06:15.187370 s
+# SWEEP high side from 1500 us
+SWEEP,1500
+SWEEP,1505
+SWEEP,1510
+SWEEP,1515
+SWEEP,1520
+SWEEP,1525
+SWEEP,1530
+SWEEP,1535
+SWEEP,1540
+SWEEP,1545
+SWEEP,1550
+SWEEP,1555
+SWEEP,1560
+SWEEP,1565
+SWEEP,1570
+SWEEP,1575
+SWEEP,1580
+SWEEP,1585
+SWEEP,1590
+SWEEP,1595
+SWEEP,1600
+# STOP (sweep: no motion to the limit) at 1600 us - NO PULSES
+# lower cell change -0.014 N, rate -0.03 N/s -> no change
+# EDGE high side: none
+# SWEEP low side from 1500 us
+SWEEP,1500
+SWEEP,1495
+SWEEP,1490
+SWEEP,1485
+SWEEP,1480
+SWEEP,1475
+SWEEP,1470
+SWEEP,1465
+SWEEP,1460
+SWEEP,1455
+SWEEP,1450
+SWEEP,1445
+SWEEP,1440
+SWEEP,1435
+SWEEP,1430
+SWEEP,1425
+SWEEP,1420
+SWEEP,1415
+SWEEP,1410
+SWEEP,1405
+SWEEP,1400
+SWEEP,1395
+SWEEP,1390
+SWEEP,1385
+����������������������������������������������������������������SWEEP,1375
+SWEEP,1370
+SWEEP,1365
+SWEEP,1360
+SWEEP,1355
+SWEEP,1350
+SWEEP,1345
+SWEEP,1340
+SWEEP,1335
+SWEEP,1330
+SWEEP,1325
+SWEEP,1320
+SWEEP,1315
+SWEEP,1310
+SWEEP,1305
+����������������������������������������������������������������# STOP (sweep: no motion to the limit) at 1300 us - NO PULSES
+# lower cell change +0.008 N, rate +0.02 N/s -> no change
+# EDGE low side: none
+# SWEEP RESULT LOWER: high edge -1 us, low edge -1 us
+# an edge was not found - preload too low / string slack? Find it by hand with p<us>.
+# capture end 2026-12-01T09:07:15.844182

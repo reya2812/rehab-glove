@@ -1,0 +1,155 @@
+# capture start 2026-12-01T08:51:12.189251 port=/dev/cu.usbserial-0001
+# typed 2026-12-01T08:51:15.958985 junk
+# unknown or busy 'junk'
+# typed 2026-12-01T08:51:23.425703 t
+# TARE upper R0=155623
+# TARE lower R0=567352
+# typed 2026-12-01T08:51:32.305536 s
+# SWEEP high side from 1500 us
+SWEEP,1500
+SWEEP,1505
+SWEEP,1510
+SWEEP,1515
+SWEEP,1520
+SWEEP,1525
+SWEEP,1530
+SWEEP,1535
+SWEEP,1540
+SWEEP,1545
+SWEEP,1550
+SWEEP,1555
+SWEEP,1560
+SWEEP,1565
+SWEEP,1570
+SWEEP,1575
+SWEEP,1580
+SWEEP,1585
+SWEEP,1590
+SWEEP,1595
+SWEEP,1600
+# STOP (sweep: no motion to the limit) at 1600 us - NO PULSES
+# upper cell change -0.005 N, rate -0.01 N/s -> no change
+# EDGE high side: none
+# SWEEP low side from 1500 us
+SWEEP,1500
+SWEEP,1495
+SWEEP,1490
+SWEEP,1485
+SWEEP,1480
+SWEEP,1475
+SWEEP,1470
+SWEEP,1465
+SWEEP,1460
+SWEEP,1455
+SWEEP,1450
+SWEEP,1445
+SWEEP,1440
+SWEEP,1435
+SWEEP,1430
+SWEEP,1425
+SWEEP,1420
+SWEEP,1415
+SWEEP,1410
+SWEEP,1405
+SWEEP,1400
+SWEEP,1395
+SWEEP,1390
+SWEEP,1385
+SWEEP,1380
+SWEEP,1375
+SWEEP,1370
+SWEEP,1365
+SWEEP,1360
+SWEEP,1355
+SWEEP,1350
+SWEEP,1345
+SWEEP,1340
+SWEEP,1335
+SWEEP,1330
+SWEEP,1325
+SWEEP,1320
+SWEEP,1315
+SWEEP,1310
+SWEEP,1305
+SWEEP,1300
+# STOP (sweep: no motion to the limit) at 1300 us - NO PULSES
+# upper cell change +0.001 N, rate +0.00 N/s -> no change
+# EDGE low side: none
+# SWEEP RESULT UPPER: high edge -1 us, low edge -1 us
+# an edge was not found - preload too low / string slack? Find it by hand with p<us>.
+# typed 2026-12-01T08:52:23.532626 p1440
+����������������������������������������������������������������# STOP (time) at 1440 us - NO PULSES
+# upper cell change +0.002 N, rate +0.00 N/s -> no change
+# typed 2026-12-01T08:52:30.638276 p1445
+# RUN 1445 us for 1000 ms
+# STOP (time) at 1445 us - NO PULSES
+# upper cell change -0.020 N, rate -0.02 N/s -> no change
+# typed 2026-12-01T08:52:39.537561 p1445
+����������������������������������������������������������������# STOP (time) at 1445 us - NO PULSES
+# upper cell change -0.003 N, rate -0.00 N/s -> no change
+# typed 2026-12-01T08:53:06.291185 p1500
+# RUN 1500 us for 1000 ms
+# STOP (time) at 1500 us - NO PULSES
+# upper cell change +0.002 N, rate +0.00 N/s -> no change
+# typed 2026-12-01T08:53:34.257130 s
+����������������������������������������������������������������WEEP,1500
+SWEEP,1505
+SWEEP,1510
+SWEEP,1515
+SWEEP,1520
+SWEEP,1525
+SWEEP,1530
+SWEEP,1535
+SWEEP,1540
+SWEEP,1545
+SWEEP,1550
+SWEEP,1555
+SWEEP,1560
+SWEEP,1565
+SWEEP,1570
+SWEEP,1575
+# STOP (sweep: motion seen) at 1575 us - NO PULSES
+# upper cell change -0.133 N, rate -0.32 N/s -> UNWINDS (tension fell)
+# EDGE high side: 1575
+# SWEEP low side from 1500 us
+SWEEP,1500
+SWEEP,1495
+SWEEP,1490
+SWEEP,1485
+SWEEP,1480
+SWEEP,1475
+SWEEP,1470
+SWEEP,1465
+SWEEP,1460
+SWEEP,1455
+SWEEP,1450
+SWEEP,1445
+SWEEP,1440
+SWEEP,1435
+SWEEP,1430
+# STOP (sweep: motion seen) at 1430 us - NO PULSES
+# upper cell change +0.262 N, rate +0.63 N/s -> WINDS (tension rose)
+# EDGE low side: 1430
+# SWEEP RESULT UPPER: high edge 1575 us, low edge 1430 us
+# STOP_US = 1502 us, dead band 1435..1570 us. Now check direction and speed with p1575 and p1430
+# typed 2026-12-01T08:53:57.893429 p1575
+# RUN 1575 us for 1000 ms
+# STOP (time) at 1575 us - NO PULSES
+# upper cell change -0.175 N, rate -0.17 N/s -> UNWINDS (tension fell)
+# typed 2026-12-01T08:54:03.505928 p1430
+# RUN 1430 us for 1000 ms
+# STOP (time) at 1430 us - NO PULSES
+# upper cell change +0.071 N, rate +0.07 N/s -> WINDS (tension rose)
+# typed 2026-12-01T08:54:07.065241 p1430
+# RUN 1430 us for 1000 ms
+# STOP (time) at 1430 us - NO PULSES
+# upper cell change +0.028 N, rate +0.03 N/s -> no change
+# typed 2026-12-01T08:54:10.551128 p1430
+# RUN 1430 us for 1000 ms
+# STOP (time) at 1430 us - NO PULSES
+# upper cell change +0.095 N, rate +0.09 N/s -> WINDS (tension rose)
+# typed 2026-12-01T08:54:25.453601 p1430
+# RUN 1430 us for 1000 ms
+# STOP (time) at 1430 us - NO PULSES
+# upper cell change +0.052 N, rate +0.05 N/s -> WINDS (tension rose)
+# capture end 2026-12-01T08:56:06.727146
